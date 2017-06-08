@@ -1,4 +1,4 @@
-# CS494 Final Report
+# Introduction to Open Source Software
 
 ## Basic Information
 - 김동관(Dongkwan Kim)

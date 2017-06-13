@@ -17,4 +17,5 @@
 - 위 내용은 이 [링크](http://mywiki.wooledge.org/BashFAQ/082)를 참고했습니다.
 
 ## Trivia
+- VM VirtualBox에서 boot2docker를 사용해봤습니다.
 - macOS 환경에서 docker를 설치하고, 수정한 Arcus를 테스트해봤습니다.

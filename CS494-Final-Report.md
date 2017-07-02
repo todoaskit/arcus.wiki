@@ -18,4 +18,7 @@
 
 ## Trivia
 - VM VirtualBox에서 boot2docker를 사용해봤습니다.
+<img src="https://raw.githubusercontent.com/todoaskit/school-works/master/Introduction-to-Open-Source-Software/assets/VM_VirtualBox.png" width="600">
+
 - macOS 환경에서 docker를 설치하고, 수정한 Arcus를 테스트해봤습니다.
+<img src="https://raw.githubusercontent.com/todoaskit/school-works/master/Introduction-to-Open-Source-Software/assets/Arcus_Test.png" width="600">
